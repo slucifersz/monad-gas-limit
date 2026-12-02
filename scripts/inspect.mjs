@@ -2,8 +2,8 @@
 // 给一个合约（或一个发送者）做 gas 体检：
 // 最近一段时间里，发给它的交易上限设了多少、估算下来需要多少、多付了多少，以及每个函数建议留多少余量。
 //
-//   node sdk/scripts/inspect.mjs --contract 0x… [--blocks 3000] [--network mainnet]
-//   node sdk/scripts/inspect.mjs --sender 0x…   （看某个地址发出的交易）
+//   node scripts/inspect.mjs --contract 0x… [--blocks 3000] [--network mainnet]
+//   node scripts/inspect.mjs --sender 0x…   （看某个地址发出的交易）
 //
 // 同时把这个合约各函数的余量写成统计文件（stats/custom/<chainId>-<地址>.json），SDK 可以直接读。
 // 只读链上数据，不发交易，不需要私钥。无第三方依赖。
@@ -26,7 +26,7 @@ const contract = args.contract?.toLowerCase();
 const sender = args.sender?.toLowerCase();
 const target = contract ?? sender;
 if (!target || !/^0x[0-9a-f]{40}$/.test(target)) {
-  console.error("用法：node sdk/scripts/inspect.mjs --contract <合约地址>   或   --sender <发送者地址>");
+  console.error("用法：node scripts/inspect.mjs --contract <合约地址>   或   --sender <发送者地址>");
   process.exit(1);
 }
 

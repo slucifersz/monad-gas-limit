@@ -10,7 +10,7 @@
 // 在此基础上多做一档分组：合约 + 函数 + 输入长度。
 //
 // 只读链上数据，不发交易，不需要私钥。无第三方依赖，Node 18+ 直接运行：
-//   node sdk/scripts/analyze.mjs --blocks 3000 --groups 15 --per-group 120
+//   node scripts/analyze.mjs --blocks 3000 --groups 15 --per-group 120
 //
 // --merge <路径或地址>  读上一份统计文件，把 6 小时内的各次运行合并成一个窗口
 // --reuse               不重新扫描，用上次保存的抽样数据重算

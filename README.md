@@ -1,4 +1,4 @@
-# backdraft-gas
+# monad-gas-limit
 
 [English](README.en.md)
 
@@ -18,7 +18,7 @@ Monad 按 gas 上限收费，不按实际用量收费；交易失败也按上限
 | 命令行 | `suggest` / `stats` / `inspect` / `analyze` |
 | MCP 服务 | 让 Agent 在发交易前查建议上限 |
 | 全网统计 | 仓库里的定时任务每小时分析一次主网上调用最多的函数，发布到 `stats` 分支 |
-| 链上登记合约（可选） | 读测试网上登记合约的实测记录，接口见 `contracts/IGasUsageRegistry.sol` |
+| 链上登记合约（可选） | 读测试网上登记合约的实测记录，接口见 `contracts/IGasUsageRegistry.sol`。合约来自 [Backdraft](https://github.com/slucifersz/backdraft-monad) |
 
 除了 `measureThroughRegistry`，所有功能只读链上数据，不发交易，不需要私钥，不需要任何账号。
 
@@ -27,11 +27,11 @@ Monad 按 gas 上限收费，不按实际用量收费；交易失败也按上限
 需要 Node 22.18 以上。
 
 ```bash
-git clone https://github.com/slucifersz/backdraft-monad.git
+git clone https://github.com/slucifersz/monad-gas-limit.git
 ```
 
 ```bash
-cd backdraft-monad/sdk && pnpm install && pnpm build
+cd monad-gas-limit && pnpm install && pnpm build
 ```
 
 ## 给一个合约做体检
@@ -50,8 +50,8 @@ node dist/cli.js inspect --contract <合约地址>
 
 ```ts
 import { createPublicClient, http } from "viem";
-import { suggestGasLimit } from "backdraft-gas";
-import { loadStats } from "backdraft-gas/node";
+import { suggestGasLimit } from "monad-gas-limit";
+import { loadStats } from "monad-gas-limit/node";
 
 const client = createPublicClient({ transport: http("https://rpc.monad.xyz") });
 const stats = await loadStats(143); // 取定时任务发布的最新统计，取不到用随包附带的
@@ -66,14 +66,14 @@ const s = await suggestGasLimit(client, { account, to, data }, { stats });
 用自己合约的统计：
 
 ```ts
-import { readStatsFile } from "backdraft-gas/node";
+import { readStatsFile } from "monad-gas-limit/node";
 const stats = readStatsFile("stats/custom/143-0x….json");
 ```
 
 ### 自动填上限
 
 ```ts
-import { withSuggestedGas } from "backdraft-gas";
+import { withSuggestedGas } from "monad-gas-limit";
 
 const wallet = withSuggestedGas(walletClient, client, { stats });
 await wallet.writeContract({ address, abi, functionName, args }); // 没写 gas，自动填
@@ -97,7 +97,7 @@ node dist/cli.js stats
 ```json
 {
   "mcpServers": {
-    "backdraft-gas": { "command": "node", "args": ["<仓库路径>/sdk/dist/mcp.js"] }
+    "monad-gas-limit": { "command": "node", "args": ["<仓库路径>/dist/mcp.js"] }
   }
 }
 ```
@@ -129,7 +129,7 @@ node dist/cli.js stats
 
 ## 已知的局限
 
-- **不是实测用量。** Monad 的回执、trace 和模拟调用里，顶层的 gas 用量都等于上限，公共 RPC 拿不到真实用量。这里用“在前一个区块的状态上重新估算”来近似。核对时发现有的交易上限比重估值低 7%–12%，链上却成功了，原因还没有查清。所以报告里的失败率、未用比例和“多付”都是近似值。
+- **不是实测用量。** Monad 的回执、trace 和模拟调用里，顶层的 gas 用量都等于上限，公共 RPC 拿不到真实用量。Envio 的 HyperSync 也一样：`gas_used` 等于上限，Monad 没有 trace 数据（只试过两笔交易）。这里用“在前一个区块的状态上重新估算”来近似。核对时发现有的交易上限比重估值低 7%–12%，链上却成功了，原因还没有查清。所以报告里的失败率、未用比例和“多付”都是近似值。
 - **整体上没有胜过固定 7.5%。** 在一次主网数据里（15 分钟，调用最多的 15 个函数，去掉占比最大的机器人合约后）：固定 7.5% 的失败率 4.0%、未用 10.4%；动态余量的失败率 2.4%、未用 18.2%。动态余量的好处集中在用量稳定的函数上：未用比例不到 1%，失败率为 0。完整数据见 `data/report-mainnet.md`。
 - **对套利机器人这类合约没用。** 它们需要的 gas 在相邻区块之间能差十倍，基于估算的方法失败率很高。
 - **全网统计的覆盖面小。** 每次运行只看约 15 分钟、调用最多的 15 个函数；6 小时窗口是把各次运行合并出来的，不是连续的 6 小时。查不到的函数退回固定 7.5%。自己的合约请用体检命令单独生成统计。
@@ -151,7 +151,7 @@ node examples/live-mainnet.mjs
 取主网最新几个区块里的真实交易，用 SDK 给建议，和发送者实际设置的上限对比。只读。
 
 ```bash
-BACKDRAFT_KEY=<测试网私钥> node examples/send-testnet.mjs
+MONAD_TESTNET_KEY=<测试网私钥> node examples/send-testnet.mjs
 ```
 
 在测试网上真发三笔交易，上限由 SDK 自动填。会花一点测试网的 MON。

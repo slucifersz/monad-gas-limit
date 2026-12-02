@@ -1,9 +1,9 @@
 {
-  "name": "backdraft-gas",
+  "name": "monad-gas-limit",
   "version": "0.1.0",
   "description": "Monad 上按函数历史用量建议 gas 上限的工具",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/slucifersz/backdraft-monad.git", "directory": "sdk" },
+  "repository": { "type": "git", "url": "https://github.com/slucifersz/monad-gas-limit.git" },
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -12,7 +12,7 @@
     "./node": { "types": "./dist/node.d.ts", "default": "./dist/node.js" },
     "./stats/*.json": "./stats/*.json"
   },
-  "bin": { "backdraft-gas": "./dist/cli.js", "backdraft-gas-mcp": "./dist/mcp.js" },
+  "bin": { "monad-gas-limit": "./dist/cli.js", "monad-gas-limit-mcp": "./dist/mcp.js" },
   "files": ["dist", "stats", "contracts", "scripts"],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",

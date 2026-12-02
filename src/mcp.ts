@@ -57,7 +57,7 @@ async function statsFor(chainId: number) {
   return stats;
 }
 
-const server = new McpServer({ name: "backdraft-gas", version: "0.1.0" });
+const server = new McpServer({ name: "monad-gas-limit", version: "0.1.0" });
 
 server.registerTool(
   "suggest_gas_limit",

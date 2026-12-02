@@ -1,3 +1,13 @@
 node_modules/
 dist/
+
+# 密钥和 token
+.env
+.env.*
+!.env.example
+
+# 生成的数据：体检结果和原始抽样
 stats/custom/
+data/raw-*.json
+
+.DS_Store

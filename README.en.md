@@ -1,4 +1,4 @@
-# backdraft-gas
+# monad-gas-limit
 
 [中文](README.md)
 
@@ -18,7 +18,7 @@ Status: early. Not published to npm yet.
 | CLI | `suggest` / `stats` / `inspect` / `analyze` |
 | MCP server | Lets an agent look up a limit before it sends |
 | Network-wide stats | A scheduled job analyzes the most-called mainnet functions hourly and publishes to the `stats` branch |
-| On-chain registry (optional) | Reads measured usage from a registry contract on testnet; interface in `contracts/IGasUsageRegistry.sol` |
+| On-chain registry (optional) | Reads measured usage from a registry contract on testnet; interface in `contracts/IGasUsageRegistry.sol`. The contract comes from [Backdraft](https://github.com/slucifersz/backdraft-monad) |
 
 Everything except `measureThroughRegistry` is read-only: no transactions, no private key, no account of any kind.
 
@@ -27,11 +27,11 @@ Everything except `measureThroughRegistry` is read-only: no transactions, no pri
 Needs Node 22.18 or later.
 
 ```bash
-git clone https://github.com/slucifersz/backdraft-monad.git
+git clone https://github.com/slucifersz/monad-gas-limit.git
 ```
 
 ```bash
-cd backdraft-monad/sdk && pnpm install && pnpm build
+cd monad-gas-limit && pnpm install && pnpm build
 ```
 
 ## Check up a contract
@@ -50,8 +50,8 @@ The check-up also writes the contract's per-function buffers to `stats/custom/<c
 
 ```ts
 import { createPublicClient, http } from "viem";
-import { suggestGasLimit } from "backdraft-gas";
-import { loadStats } from "backdraft-gas/node";
+import { suggestGasLimit } from "monad-gas-limit";
+import { loadStats } from "monad-gas-limit/node";
 
 const client = createPublicClient({ transport: http("https://rpc.monad.xyz") });
 const stats = await loadStats(143); // latest published stats; falls back to the bundled copy
@@ -66,14 +66,14 @@ const s = await suggestGasLimit(client, { account, to, data }, { stats });
 With stats for your own contract:
 
 ```ts
-import { readStatsFile } from "backdraft-gas/node";
+import { readStatsFile } from "monad-gas-limit/node";
 const stats = readStatsFile("stats/custom/143-0x….json");
 ```
 
 ### Fill gas automatically
 
 ```ts
-import { withSuggestedGas } from "backdraft-gas";
+import { withSuggestedGas } from "monad-gas-limit";
 
 const wallet = withSuggestedGas(walletClient, client, { stats });
 await wallet.writeContract({ address, abi, functionName, args }); // no gas given: filled in
@@ -97,7 +97,7 @@ node dist/cli.js stats
 ```json
 {
   "mcpServers": {
-    "backdraft-gas": { "command": "node", "args": ["<repo path>/sdk/dist/mcp.js"] }
+    "monad-gas-limit": { "command": "node", "args": ["<repo path>/dist/mcp.js"] }
   }
 }
 ```
@@ -129,7 +129,7 @@ One addition: grouping by (contract, function, calldata length).
 
 ## Known limits
 
-- **Not measured usage.** On Monad the top-level gas used in receipts, traces and simulated calls equals the gas limit, so real usage is not available from public RPC. This tool approximates it by re-estimating at the previous block's state. We found transactions that succeeded on-chain with limits 7–12% below that re-estimate and have not found out why. Failure rates, unused shares and "overpaid" figures are therefore approximations.
+- **Not measured usage.** On Monad the top-level gas used in receipts, traces and simulated calls equals the gas limit, so real usage is not available from public RPC. Envio HyperSync is the same: `gas_used` equals the limit and there is no trace data for Monad (checked on two transactions only). This tool approximates it by re-estimating at the previous block's state. We found transactions that succeeded on-chain with limits 7–12% below that re-estimate and have not found out why. Failure rates, unused shares and "overpaid" figures are therefore approximations.
 - **Not better than a fixed 7.5% overall.** In one mainnet sample (15 minutes, the 15 most-called functions, excluding the largest bot contract): fixed 7.5% failed 4.0% with 10.4% unused; the dynamic buffer failed 2.4% with 18.2% unused. The gain is concentrated in stable functions: under 1% unused with no failures. Full data in `data/report-mainnet.md`.
 - **No use for arbitrage-bot style contracts.** Their gas need can change tenfold between adjacent blocks; any estimate-based method fails often.
 - **Network-wide stats cover little.** Each run looks at about 15 minutes and the 15 most-called functions; the 6-hour window is merged from separate runs, not six continuous hours. Functions not covered fall back to fixed 7.5%. Use the check-up for your own contract.
@@ -151,7 +151,7 @@ node examples/live-mainnet.mjs
 Takes real transactions from the latest mainnet blocks, asks the SDK for a suggestion, and compares it with the limit the sender set. Read-only.
 
 ```bash
-BACKDRAFT_KEY=<testnet private key> node examples/send-testnet.mjs
+MONAD_TESTNET_KEY=<testnet private key> node examples/send-testnet.mjs
 ```
 
 Sends three real transactions on testnet with limits filled in by the SDK. Costs a little testnet MON.

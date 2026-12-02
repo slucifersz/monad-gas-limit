@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // 命令行：
-//   backdraft-gas suggest --to 0x… --data 0x… --from 0x… [--network mainnet|testnet]
-//   backdraft-gas stats [--network mainnet|testnet]
-//   backdraft-gas inspect --contract 0x… | --sender 0x…   给一个合约或发送者做体检
-//   backdraft-gas analyze                                  重新生成全网统计
+//   monad-gas-limit suggest --to 0x… --data 0x… --from 0x… [--network mainnet|testnet]
+//   monad-gas-limit stats [--network mainnet|testnet]
+//   monad-gas-limit inspect --contract 0x… | --sender 0x…   给一个合约或发送者做体检
+//   monad-gas-limit analyze                                  重新生成全网统计
 // 只读链上数据，不发交易，不需要私钥。
 
 import { spawnSync } from "node:child_process";
@@ -37,13 +37,13 @@ const pct = (v: number) => (v * 100).toFixed(1) + "%";
 const age = (s: number) => (s < 3600 ? `${Math.round(s / 60)} 分钟` : s < 172800 ? `${(s / 3600).toFixed(1)} 小时` : `${Math.round(s / 86400)} 天`);
 
 const USAGE = `用法：
-  backdraft-gas suggest --to <合约地址> --data <调用数据> [--from <发送者>] [--value <wei>]
+  monad-gas-limit suggest --to <合约地址> --data <调用数据> [--from <发送者>] [--value <wei>]
                         [--network mainnet|testnet] [--rpc <地址>] [--json]
                         [--stats-file <路径>] [--stats-url <地址>] [--offline]
                         [--registry] [--by-length] [--lookback <区块数>]
-  backdraft-gas stats   [--network mainnet|testnet] [--stats-file <路径>] [--stats-url <地址>] [--offline]
-  backdraft-gas inspect --contract <合约地址> | --sender <发送者地址> [--blocks 3000] [--network …] [--json]
-  backdraft-gas analyze [--blocks 3000] [--groups 15] [--per-group 120] [--network …]
+  monad-gas-limit stats   [--network mainnet|testnet] [--stats-file <路径>] [--stats-url <地址>] [--offline]
+  monad-gas-limit inspect --contract <合约地址> | --sender <发送者地址> [--blocks 3000] [--network …] [--json]
+  monad-gas-limit analyze [--blocks 3000] [--groups 15] [--per-group 120] [--network …]
 
 统计文件默认取仓库定时任务发布的最新一份，取不到用随包附带的；--offline 不联网。`;
 

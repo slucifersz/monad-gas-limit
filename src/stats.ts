@@ -78,8 +78,8 @@ export function statsAgeSeconds(stats: GasStats, nowMs: number = Date.now()): nu
 }
 
 /** 定时任务发布的最新统计文件的地址（仓库的 stats 分支，每 3 小时更新一次）。 */
-export function statsUrl(chainId: number, repo = "slucifersz/backdraft-monad", ref = "stats"): string {
-  return `https://raw.githubusercontent.com/${repo}/${ref}/sdk/stats/${chainId}.json`;
+export function statsUrl(chainId: number, repo = "slucifersz/monad-gas-limit", ref = "stats"): string {
+  return `https://raw.githubusercontent.com/${repo}/${ref}/stats/${chainId}.json`;
 }
 
 /** 从一个地址取统计文件。取不到或格式不对返回 null，不抛错。网络不稳时会再试一次。 */

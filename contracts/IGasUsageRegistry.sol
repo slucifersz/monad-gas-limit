@@ -3,7 +3,7 @@ pragma solidity ^0.8.20;
 
 /// @title 链上 Gas 用量登记表的只读接口
 /// @notice 合约里没法调用 eth_estimateGas。需要给别的合约设 gas 的合约（跨链执行器、keeper、relayer）
-/// 可以通过这个接口读取链上实测过的用量。规范见 docs/MRC-draft-gas-usage-registry.md。
+/// 可以通过这个接口读取链上实测过的用量。规范见 https://github.com/slucifersz/backdraft-monad/blob/main/docs/MRC-draft-gas-usage-registry.md
 /// 参考实现目前只部署在 Monad 测试网：0xc7c9aA27aBD518AE4E321A91F33d2CB8e4338AbB
 interface IGasUsageRegistry {
     struct Stat {
