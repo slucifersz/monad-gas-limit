@@ -1,0 +1,1037 @@
+{
+  "version": 1,
+  "chainId": 143,
+  "network": "mainnet",
+  "createdAt": "2026-12-05T18:03:55.737Z",
+  "fromBlock": 128213210,
+  "toBlock": 128216209,
+  "windowSeconds": 905,
+  "method": "max(est@N-1 / est@N-1-X - 1, 0) 的窗口内最大值，限制在 0–0.5；est 为 eth_estimateGas 的历史重估值",
+  "minHistory": 10,
+  "lookbackBlocks": [
+    1,
+    10
+  ],
+  "groups": {
+    "0xd32edf6642d917dbbe7b8bf8e5d6f5df6a9fff58:0x0c7abd22": {
+      "calls": 18333,
+      "estimateMedian": 714400,
+      "estimateMax": 1633039,
+      "lookbacks": {
+        "1": {
+          "buffer": 0.5,
+          "samples": 120
+        },
+        "10": {
+          "buffer": 0.5,
+          "samples": 120
+        }
+      },
+      "byLen": {
+        "612": {
+          "1": {
+            "buffer": 0.0587,
+            "samples": 35
+          },
+          "10": {
+            "buffer": 0.5,
+            "samples": 35
+          }
+        },
+        "1188": {
+          "1": {
+            "buffer": 0.5,
+            "samples": 12
+          },
+          "10": {
+            "buffer": 0.5,
+            "samples": 12
+          }
+        },
+        "2372": {
+          "1": {
+            "buffer": 0.0145,
+            "samples": 39
+          },
+          "10": {
+            "buffer": 0.0237,
+            "samples": 39
+          }
+        },
+        "2948": {
+          "1": {
+            "buffer": 0.0117,
+            "samples": 14
+          },
+          "10": {
+            "buffer": 0.0137,
+            "samples": 14
+          }
+        }
+      }
+    },
+    "0x1e086a5a8740f2ddebd6b6d292ca998fab9ce3fc:0x39435dac": {
+      "calls": 8188,
+      "estimateMedian": 301826,
+      "estimateMax": 774204,
+      "lookbacks": {
+        "1": {
+          "buffer": 0.2293,
+          "samples": 120
+        },
+        "10": {
+          "buffer": 0.1666,
+          "samples": 120
+        }
+      },
+      "byLen": {
+        "580": {
+          "1": {
+            "buffer": 0.1025,
+            "samples": 67
+          },
+          "10": {
+            "buffer": 0.1666,
+            "samples": 67
+          }
+        },
+        "1060": {
+          "1": {
+            "buffer": 0.2293,
+            "samples": 28
+          },
+          "10": {
+            "buffer": 0.0749,
+            "samples": 28
+          }
+        },
+        "1540": {
+          "1": {
+            "buffer": 0.0103,
+            "samples": 14
+          },
+          "10": {
+            "buffer": 0.1282,
+            "samples": 14
+          }
+        }
+      }
+    },
+    "0xf92c9317ec8b7ed80910cfb5beca00b23ee7d2bb:0x35e534ea": {
+      "calls": 4766,
+      "estimateMedian": 1041197,
+      "estimateMax": 1294333,
+      "lookbacks": {
+        "1": {
+          "buffer": 0.1435,
+          "samples": 120
+        },
+        "10": {
+          "buffer": 0.1187,
+          "samples": 120
+        }
+      },
+      "byLen": {
+        "2020": {
+          "1": {
+            "buffer": 0.1435,
+            "samples": 97
+          },
+          "10": {
+            "buffer": 0.093,
+            "samples": 97
+          }
+        },
+        "2596": {
+          "1": {
+            "buffer": 0.0122,
+            "samples": 21
+          },
+          "10": {
+            "buffer": 0.1187,
+            "samples": 21
+          }
+        }
+      }
+    },
+    "0x80c74517bcc2d67ffe02d3ed886796272f647210:0x59558d29": {
+      "calls": 3032,
+      "estimateMedian": 73380,
+      "estimateMax": 73578,
+      "lookbacks": {
+        "1": {
+          "buffer": 0,
+          "samples": 120
+        },
+        "10": {
+          "buffer": 0,
+          "samples": 115
+        }
+      },
+      "byLen": {
+        "260": {
+          "1": {
+            "buffer": 0,
+            "samples": 120
+          },
+          "10": {
+            "buffer": 0,
+            "samples": 115
+          }
+        }
+      }
+    },
+    "0x33176be288e54c440941d407df33456a23ede078:0xf31604c7": {
+      "calls": 3000,
+      "estimateMedian": 33641,
+      "estimateMax": 33653,
+      "lookbacks": {
+        "1": {
+          "buffer": 0,
+          "samples": 120
+        },
+        "10": {
+          "buffer": 0,
+          "samples": 120
+        }
+      },
+      "byLen": {
+        "68": {
+          "1": {
+            "buffer": 0,
+            "samples": 120
+          },
+          "10": {
+            "buffer": 0,
+            "samples": 120
+          }
+        }
+      }
+    },
+    "0x34b6552d57a35a1d042ccae1951bd1c370112a6f:0x5bf9264c": {
+      "calls": 2496,
+      "estimateMedian": 90563,
+      "estimateMax": 682006,
+      "lookbacks": {
+        "1": {
+          "buffer": 0.0004,
+          "samples": 120
+        },
+        "10": {
+          "buffer": 0.0353,
+          "samples": 120
+        }
+      },
+      "byLen": {
+        "356": {
+          "1": {
+            "buffer": 0,
+            "samples": 55
+          },
+          "10": {
+            "buffer": 0.0002,
+            "samples": 55
+          }
+        },
+        "644": {
+          "1": {
+            "buffer": 0,
+            "samples": 15
+          },
+          "10": {
+            "buffer": 0.0002,
+            "samples": 15
+          }
+        }
+      }
+    },
+    "0xb50c06ea84b2a26a4a525170869a02a84c07691f:0xae7e8d81": {
+      "calls": 2476,
+      "estimateMedian": 34209,
+      "estimateMax": 34222,
+      "lookbacks": {
+        "1": {
+          "buffer": 0,
+          "samples": 120
+        }
+      },
+      "byLen": {
+        "36": {
+          "1": {
+            "buffer": 0,
+            "samples": 120
+          }
+        }
+      }
+    },
+    "0x34b6552d57a35a1d042ccae1951bd1c370112a6f:0xcffefd2e": {
+      "calls": 1945,
+      "estimateMedian": 264324,
+      "estimateMax": 1434670,
+      "lookbacks": {
+        "1": {
+          "buffer": 0.0296,
+          "samples": 120
+        },
+        "10": {
+          "buffer": 0.5,
+          "samples": 120
+        }
+      },
+      "byLen": {
+        "836": {
+          "1": {
+            "buffer": 0.0057,
+            "samples": 63
+          },
+          "10": {
+            "buffer": 0.5,
+            "samples": 63
+          }
+        },
+        "1060": {
+          "1": {
+            "buffer": 0,
+            "samples": 22
+          },
+          "10": {
+            "buffer": 0.0004,
+            "samples": 22
+          }
+        },
+        "1540": {
+          "1": {
+            "buffer": 0.0296,
+            "samples": 13
+          },
+          "10": {
+            "buffer": 0.5,
+            "samples": 13
+          }
+        }
+      }
+    },
+    "0x34b6552d57a35a1d042ccae1951bd1c370112a6f:0x39435dac": {
+      "calls": 1861,
+      "estimateMedian": 203921,
+      "estimateMax": 411605,
+      "lookbacks": {
+        "1": {
+          "buffer": 0.0448,
+          "samples": 116
+        },
+        "10": {
+          "buffer": 0.5,
+          "samples": 112
+        }
+      },
+      "byLen": {
+        "580": {
+          "1": {
+            "buffer": 0.0448,
+            "samples": 116
+          },
+          "10": {
+            "buffer": 0.5,
+            "samples": 112
+          }
+        }
+      }
+    },
+    "0xf42df81ac9e0d6cf56d79b69cb10ea312561ad97:0x9ac0761c": {
+      "calls": 1811,
+      "estimateMedian": 182431,
+      "estimateMax": 308606,
+      "lookbacks": {
+        "1": {
+          "buffer": 0.5,
+          "samples": 120
+        },
+        "10": {
+          "buffer": 0,
+          "samples": 11
+        }
+      },
+      "byLen": {
+        "132": {
+          "1": {
+            "buffer": 0.5,
+            "samples": 120
+          },
+          "10": {
+            "buffer": 0,
+            "samples": 11
+          }
+        }
+      }
+    },
+    "0x0d97dc33264bfc1c226207428a79b26757fb9dc3:0x3593564c": {
+      "calls": 982,
+      "estimateMedian": 290724,
+      "estimateMax": 29000000,
+      "lookbacks": {
+        "1": {
+          "buffer": 0.5,
+          "samples": 111
+        },
+        "10": {
+          "buffer": 0.5,
+          "samples": 108
+        }
+      },
+      "byLen": {
+        "1092": {
+          "1": {
+            "buffer": 0.5,
+            "samples": 109
+          },
+          "10": {
+            "buffer": 0.5,
+            "samples": 106
+          }
+        }
+      }
+    },
+    "0x6022e850414f1f73dd32e73b25554138a988d6fb:0x6450738f": {
+      "calls": 860,
+      "estimateMedian": 368205,
+      "estimateMax": 412091,
+      "lookbacks": {
+        "1": {
+          "buffer": 0.1309,
+          "samples": 105
+        },
+        "10": {
+          "buffer": 0.5,
+          "samples": 78
+        }
+      },
+      "byLen": {
+        "676": {
+          "1": {
+            "buffer": 0,
+            "samples": 17
+          }
+        },
+        "804": {
+          "1": {
+            "buffer": 0.1309,
+            "samples": 39
+          },
+          "10": {
+            "buffer": 0.5,
+            "samples": 39
+          }
+        },
+        "868": {
+          "1": {
+            "buffer": 0.0242,
+            "samples": 49
+          },
+          "10": {
+            "buffer": 0.0332,
+            "samples": 38
+          }
+        }
+      }
+    },
+    "0xf42df81ac9e0d6cf56d79b69cb10ea312561ad97:0x84403c1b": {
+      "calls": 692,
+      "estimateMedian": 295728,
+      "estimateMax": 317367,
+      "lookbacks": {
+        "1": {
+          "buffer": 0.0383,
+          "samples": 113
+        },
+        "10": {
+          "buffer": 0.0383,
+          "samples": 89
+        }
+      },
+      "byLen": {
+        "580": {
+          "1": {
+            "buffer": 0.0383,
+            "samples": 113
+          },
+          "10": {
+            "buffer": 0.0383,
+            "samples": 89
+          }
+        }
+      }
+    },
+    "0x997d371684ccd06a28b3ba51baa0e8fec8f37063:0x013b6436": {
+      "calls": 686,
+      "estimateMedian": 68690,
+      "estimateMax": 75923,
+      "lookbacks": {
+        "1": {
+          "buffer": 0,
+          "samples": 101
+        }
+      },
+      "byLen": {
+        "157": {
+          "1": {
+            "buffer": 0,
+            "samples": 19
+          }
+        },
+        "163": {
+          "1": {
+            "buffer": 0,
+            "samples": 19
+          }
+        },
+        "169": {
+          "1": {
+            "buffer": 0,
+            "samples": 13
+          }
+        },
+        "187": {
+          "1": {
+            "buffer": 0,
+            "samples": 38
+          }
+        }
+      }
+    },
+    "0xae5b4a1775f05b8818209e35c01630feac99b60b:0xae7e8d81": {
+      "calls": 590,
+      "estimateMedian": 33767,
+      "estimateMax": 33830,
+      "lookbacks": {
+        "1": {
+          "buffer": 0,
+          "samples": 120
+        }
+      },
+      "byLen": {
+        "36": {
+          "1": {
+            "buffer": 0,
+            "samples": 120
+          }
+        }
+      }
+    }
+  },
+  "runs": [
+    {
+      "createdAt": "2026-12-05T18:03:55.737Z",
+      "fromBlock": 128213210,
+      "toBlock": 128216209,
+      "windowSeconds": 905,
+      "groups": {
+        "0xd32edf6642d917dbbe7b8bf8e5d6f5df6a9fff58:0x0c7abd22": {
+          "calls": 18333,
+          "estimateMedian": 714400,
+          "estimateMax": 1633039,
+          "lookbacks": {
+            "1": {
+              "buffer": 0.5,
+              "samples": 120
+            },
+            "10": {
+              "buffer": 0.5,
+              "samples": 120
+            }
+          },
+          "byLen": {
+            "612": {
+              "1": {
+                "buffer": 0.0587,
+                "samples": 35
+              },
+              "10": {
+                "buffer": 0.5,
+                "samples": 35
+              }
+            },
+            "1188": {
+              "1": {
+                "buffer": 0.5,
+                "samples": 12
+              },
+              "10": {
+                "buffer": 0.5,
+                "samples": 12
+              }
+            },
+            "2372": {
+              "1": {
+                "buffer": 0.0145,
+                "samples": 39
+              },
+              "10": {
+                "buffer": 0.0237,
+                "samples": 39
+              }
+            },
+            "2948": {
+              "1": {
+                "buffer": 0.0117,
+                "samples": 14
+              },
+              "10": {
+                "buffer": 0.0137,
+                "samples": 14
+              }
+            }
+          }
+        },
+        "0x1e086a5a8740f2ddebd6b6d292ca998fab9ce3fc:0x39435dac": {
+          "calls": 8188,
+          "estimateMedian": 301826,
+          "estimateMax": 774204,
+          "lookbacks": {
+            "1": {
+              "buffer": 0.2293,
+              "samples": 120
+            },
+            "10": {
+              "buffer": 0.1666,
+              "samples": 120
+            }
+          },
+          "byLen": {
+            "580": {
+              "1": {
+                "buffer": 0.1025,
+                "samples": 67
+              },
+              "10": {
+                "buffer": 0.1666,
+                "samples": 67
+              }
+            },
+            "1060": {
+              "1": {
+                "buffer": 0.2293,
+                "samples": 28
+              },
+              "10": {
+                "buffer": 0.0749,
+                "samples": 28
+              }
+            },
+            "1540": {
+              "1": {
+                "buffer": 0.0103,
+                "samples": 14
+              },
+              "10": {
+                "buffer": 0.1282,
+                "samples": 14
+              }
+            }
+          }
+        },
+        "0xf92c9317ec8b7ed80910cfb5beca00b23ee7d2bb:0x35e534ea": {
+          "calls": 4766,
+          "estimateMedian": 1041197,
+          "estimateMax": 1294333,
+          "lookbacks": {
+            "1": {
+              "buffer": 0.1435,
+              "samples": 120
+            },
+            "10": {
+              "buffer": 0.1187,
+              "samples": 120
+            }
+          },
+          "byLen": {
+            "2020": {
+              "1": {
+                "buffer": 0.1435,
+                "samples": 97
+              },
+              "10": {
+                "buffer": 0.093,
+                "samples": 97
+              }
+            },
+            "2596": {
+              "1": {
+                "buffer": 0.0122,
+                "samples": 21
+              },
+              "10": {
+                "buffer": 0.1187,
+                "samples": 21
+              }
+            }
+          }
+        },
+        "0x80c74517bcc2d67ffe02d3ed886796272f647210:0x59558d29": {
+          "calls": 3032,
+          "estimateMedian": 73380,
+          "estimateMax": 73578,
+          "lookbacks": {
+            "1": {
+              "buffer": 0,
+              "samples": 120
+            },
+            "10": {
+              "buffer": 0,
+              "samples": 115
+            }
+          },
+          "byLen": {
+            "260": {
+              "1": {
+                "buffer": 0,
+                "samples": 120
+              },
+              "10": {
+                "buffer": 0,
+                "samples": 115
+              }
+            }
+          }
+        },
+        "0x33176be288e54c440941d407df33456a23ede078:0xf31604c7": {
+          "calls": 3000,
+          "estimateMedian": 33641,
+          "estimateMax": 33653,
+          "lookbacks": {
+            "1": {
+              "buffer": 0,
+              "samples": 120
+            },
+            "10": {
+              "buffer": 0,
+              "samples": 120
+            }
+          },
+          "byLen": {
+            "68": {
+              "1": {
+                "buffer": 0,
+                "samples": 120
+              },
+              "10": {
+                "buffer": 0,
+                "samples": 120
+              }
+            }
+          }
+        },
+        "0x34b6552d57a35a1d042ccae1951bd1c370112a6f:0x5bf9264c": {
+          "calls": 2496,
+          "estimateMedian": 90563,
+          "estimateMax": 682006,
+          "lookbacks": {
+            "1": {
+              "buffer": 0.0004,
+              "samples": 120
+            },
+            "10": {
+              "buffer": 0.0353,
+              "samples": 120
+            }
+          },
+          "byLen": {
+            "356": {
+              "1": {
+                "buffer": 0,
+                "samples": 55
+              },
+              "10": {
+                "buffer": 0.0002,
+                "samples": 55
+              }
+            },
+            "644": {
+              "1": {
+                "buffer": 0,
+                "samples": 15
+              },
+              "10": {
+                "buffer": 0.0002,
+                "samples": 15
+              }
+            }
+          }
+        },
+        "0xb50c06ea84b2a26a4a525170869a02a84c07691f:0xae7e8d81": {
+          "calls": 2476,
+          "estimateMedian": 34209,
+          "estimateMax": 34222,
+          "lookbacks": {
+            "1": {
+              "buffer": 0,
+              "samples": 120
+            }
+          },
+          "byLen": {
+            "36": {
+              "1": {
+                "buffer": 0,
+                "samples": 120
+              }
+            }
+          }
+        },
+        "0x34b6552d57a35a1d042ccae1951bd1c370112a6f:0xcffefd2e": {
+          "calls": 1945,
+          "estimateMedian": 264324,
+          "estimateMax": 1434670,
+          "lookbacks": {
+            "1": {
+              "buffer": 0.0296,
+              "samples": 120
+            },
+            "10": {
+              "buffer": 0.5,
+              "samples": 120
+            }
+          },
+          "byLen": {
+            "836": {
+              "1": {
+                "buffer": 0.0057,
+                "samples": 63
+              },
+              "10": {
+                "buffer": 0.5,
+                "samples": 63
+              }
+            },
+            "1060": {
+              "1": {
+                "buffer": 0,
+                "samples": 22
+              },
+              "10": {
+                "buffer": 0.0004,
+                "samples": 22
+              }
+            },
+            "1540": {
+              "1": {
+                "buffer": 0.0296,
+                "samples": 13
+              },
+              "10": {
+                "buffer": 0.5,
+                "samples": 13
+              }
+            }
+          }
+        },
+        "0x34b6552d57a35a1d042ccae1951bd1c370112a6f:0x39435dac": {
+          "calls": 1861,
+          "estimateMedian": 203921,
+          "estimateMax": 411605,
+          "lookbacks": {
+            "1": {
+              "buffer": 0.0448,
+              "samples": 116
+            },
+            "10": {
+              "buffer": 0.5,
+              "samples": 112
+            }
+          },
+          "byLen": {
+            "580": {
+              "1": {
+                "buffer": 0.0448,
+                "samples": 116
+              },
+              "10": {
+                "buffer": 0.5,
+                "samples": 112
+              }
+            }
+          }
+        },
+        "0xf42df81ac9e0d6cf56d79b69cb10ea312561ad97:0x9ac0761c": {
+          "calls": 1811,
+          "estimateMedian": 182431,
+          "estimateMax": 308606,
+          "lookbacks": {
+            "1": {
+              "buffer": 0.5,
+              "samples": 120
+            },
+            "10": {
+              "buffer": 0,
+              "samples": 11
+            }
+          },
+          "byLen": {
+            "132": {
+              "1": {
+                "buffer": 0.5,
+                "samples": 120
+              },
+              "10": {
+                "buffer": 0,
+                "samples": 11
+              }
+            }
+          }
+        },
+        "0x0d97dc33264bfc1c226207428a79b26757fb9dc3:0x3593564c": {
+          "calls": 982,
+          "estimateMedian": 290724,
+          "estimateMax": 29000000,
+          "lookbacks": {
+            "1": {
+              "buffer": 0.5,
+              "samples": 111
+            },
+            "10": {
+              "buffer": 0.5,
+              "samples": 108
+            }
+          },
+          "byLen": {
+            "1092": {
+              "1": {
+                "buffer": 0.5,
+                "samples": 109
+              },
+              "10": {
+                "buffer": 0.5,
+                "samples": 106
+              }
+            }
+          }
+        },
+        "0x6022e850414f1f73dd32e73b25554138a988d6fb:0x6450738f": {
+          "calls": 860,
+          "estimateMedian": 368205,
+          "estimateMax": 412091,
+          "lookbacks": {
+            "1": {
+              "buffer": 0.1309,
+              "samples": 105
+            },
+            "10": {
+              "buffer": 0.5,
+              "samples": 78
+            }
+          },
+          "byLen": {
+            "676": {
+              "1": {
+                "buffer": 0,
+                "samples": 17
+              }
+            },
+            "804": {
+              "1": {
+                "buffer": 0.1309,
+                "samples": 39
+              },
+              "10": {
+                "buffer": 0.5,
+                "samples": 39
+              }
+            },
+            "868": {
+              "1": {
+                "buffer": 0.0242,
+                "samples": 49
+              },
+              "10": {
+                "buffer": 0.0332,
+                "samples": 38
+              }
+            }
+          }
+        },
+        "0xf42df81ac9e0d6cf56d79b69cb10ea312561ad97:0x84403c1b": {
+          "calls": 692,
+          "estimateMedian": 295728,
+          "estimateMax": 317367,
+          "lookbacks": {
+            "1": {
+              "buffer": 0.0383,
+              "samples": 113
+            },
+            "10": {
+              "buffer": 0.0383,
+              "samples": 89
+            }
+          },
+          "byLen": {
+            "580": {
+              "1": {
+                "buffer": 0.0383,
+                "samples": 113
+              },
+              "10": {
+                "buffer": 0.0383,
+                "samples": 89
+              }
+            }
+          }
+        },
+        "0x997d371684ccd06a28b3ba51baa0e8fec8f37063:0x013b6436": {
+          "calls": 686,
+          "estimateMedian": 68690,
+          "estimateMax": 75923,
+          "lookbacks": {
+            "1": {
+              "buffer": 0,
+              "samples": 101
+            }
+          },
+          "byLen": {
+            "157": {
+              "1": {
+                "buffer": 0,
+                "samples": 19
+              }
+            },
+            "163": {
+              "1": {
+                "buffer": 0,
+                "samples": 19
+              }
+            },
+            "169": {
+              "1": {
+                "buffer": 0,
+                "samples": 13
+              }
+            },
+            "187": {
+              "1": {
+                "buffer": 0,
+                "samples": 38
+              }
+            }
+          }
+        },
+        "0xae5b4a1775f05b8818209e35c01630feac99b60b:0xae7e8d81": {
+          "calls": 590,
+          "estimateMedian": 33767,
+          "estimateMax": 33830,
+          "lookbacks": {
+            "1": {
+              "buffer": 0,
+              "samples": 120
+            }
+          },
+          "byLen": {
+            "36": {
+              "1": {
+                "buffer": 0,
+                "samples": 120
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
