@@ -1,0 +1,1183 @@
+{
+  "network": "mainnet",
+  "chainId": 143,
+  "createdAt": "2026-12-12T11:10:57.706Z",
+  "from": 130134516,
+  "head": 130137515,
+  "evals": [
+    {
+      "lookback": 1,
+      "overall": {
+        "actual": {
+          "n": 27833,
+          "failRate": 0.23271566126540802,
+          "unused": 0.35116929663906515
+        },
+        "fixed": {
+          "n": 27833,
+          "failRate": 0.01759715634897674,
+          "unused": 0.07596573749540303
+        },
+        "dynamic": {
+          "n": 27833,
+          "failRate": 0.013203091749400646,
+          "unused": 0.2417072065021821
+        },
+        "dynamicLen": {
+          "n": 27833,
+          "failRate": 0.020869351225562115,
+          "unused": 0.17294687577736542
+        },
+        "dynamicP95": {
+          "n": 27833,
+          "failRate": 0.024473286602033725,
+          "unused": 0.10862514904377135
+        }
+      },
+      "groups": [
+        {
+          "key": "0xd32edf6642d917dbbe7b8bf8e5d6f5df6a9fff58:0x0c7abd22",
+          "count": 8283,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 9,
+          "est0Median": 300351,
+          "est0Max": 1950839,
+          "reqMax": 8.001448840696735,
+          "reqP95": 0.05858574766916358,
+          "suggestedBuffer": 0.5,
+          "actual": {
+            "n": 120,
+            "failRate": 0.008333333333333333,
+            "unused": 0.3448838358403212
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0.05,
+            "unused": 0.08068319913736686
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0.03333333333333333,
+            "unused": 0.32241159815067394
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0.058333333333333334,
+            "unused": 0.21221399797086007
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0.06666666666666667,
+            "unused": 0.1650590530051879
+          }
+        },
+        {
+          "key": "0x754704bc059f8c67012fed69bc8a327a5aafb603:0xe3ee160e",
+          "count": 5728,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 147283,
+          "est0Max": 147303,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.06977024601288143
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004149858505781613
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004149858505781613
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004149858505781613
+          }
+        },
+        {
+          "key": "0x80c74517bcc2d67ffe02d3ed886796272f647210:0x59558d29",
+          "count": 3004,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 73770,
+          "est0Max": 73991,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 120,
+            "failRate": 1,
+            "unused": 0
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.06977397962309655
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004151611389102776
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004151611389102776
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004151611389102776
+          }
+        },
+        {
+          "key": "0x33176be288e54c440941d407df33456a23ede078:0xf31604c7",
+          "count": 2999,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 33641,
+          "est0Max": 33653,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 120,
+            "failRate": 1,
+            "unused": 0
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.07886871076617083
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.01385557065826152
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.01385557065826152
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.01385557065826152
+          }
+        },
+        {
+          "key": "0x1c66b5678cfa7d1b3de49083333b4664c33599af:0xae7e8d81",
+          "count": 1579,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 34363,
+          "est0Max": 34376,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.656346
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.06978263375356317
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004150892638727932
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004150892638727932
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004150892638727932
+          }
+        },
+        {
+          "key": "0x34b6552d57a35a1d042ccae1951bd1c370112a6f:0x5bf9264c",
+          "count": 1049,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 9,
+          "est0Median": 90569,
+          "est0Max": 362720,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.09165390628650594
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.07077994301900176
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.006266255843981464
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.006266255843981464
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.006266255843981464
+          }
+        },
+        {
+          "key": "0xf92c9317ec8b7ed80910cfb5beca00b23ee7d2bb:0xedfd04fc",
+          "count": 974,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 661377,
+          "est0Max": 693837,
+          "reqMax": 0.6986676240425196,
+          "reqP95": 0.008106314702766015,
+          "suggestedBuffer": 0.5,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.4919987729143285
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0.041666666666666664,
+            "unused": 0.0702407230672965
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0.041666666666666664,
+            "unused": 0.29647193718872
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0.041666666666666664,
+            "unused": 0.29647193718872
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0.06666666666666667,
+            "unused": 0.010309866515034537
+          }
+        },
+        {
+          "key": "0xf92c9317ec8b7ed80910cfb5beca00b23ee7d2bb:0x35e534ea",
+          "count": 843,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 2,
+          "est0Median": 675342,
+          "est0Max": 1057147,
+          "reqMax": 0.5341717030745547,
+          "reqP95": 0,
+          "suggestedBuffer": 0.5,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.5303683462695623
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0.03333333333333333,
+            "unused": 0.06982819988271312
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0.03333333333333333,
+            "unused": 0.28858916767191994
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0.03333333333333333,
+            "unused": 0.28858916767191994
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0.03333333333333333,
+            "unused": 0.16243997661327497
+          }
+        },
+        {
+          "key": "0xae5b4a1775f05b8818209e35c01630feac99b60b:0xae7e8d81",
+          "count": 655,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 33758,
+          "est0Max": 33830,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.3985278273809524
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.07111490764449924
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.0055811452012976505
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.0055811452012976505
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.0055811452012976505
+          }
+        },
+        {
+          "key": "0x02fe828a897b18ea37fa477436a8013578a3aa96:0xae7e8d81",
+          "count": 650,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 33815,
+          "est0Max": 33830,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.39925133928571427
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.07378336057816398
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.008434261685869866
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.008434261685869866
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.008434261685869866
+          }
+        },
+        {
+          "key": "0x368ee51e47a594fe1e9908b48228748a30bc7ca4:0xb7a16251",
+          "count": 454,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 252111,
+          "est0Max": 252458,
+          "reqMax": 0.000003969246279877936,
+          "reqP95": 0,
+          "suggestedBuffer": 0.000003969246279877936,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.16666658862603304
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.0697691786776411
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004156029318430941
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004156029318430941
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0.008333333333333333,
+            "unused": 0.0041845663398111755
+          }
+        },
+        {
+          "key": "0x98dc6e90d4c2f212ed9d124ad2afba4833268633:0xb7a16251",
+          "count": 452,
+          "sampled": 120,
+          "valid": 119,
+          "distinctLens": 1,
+          "est0Median": 241399,
+          "est0Max": 241516,
+          "reqMax": 0.13216951759321782,
+          "reqP95": 0,
+          "suggestedBuffer": 0.13216951759321782,
+          "actual": {
+            "n": 119,
+            "failRate": 0,
+            "unused": 0.1666667005447863
+          },
+          "fixed": {
+            "n": 119,
+            "failRate": 0.008403361344537815,
+            "unused": 0.06976925425065443
+          },
+          "dynamic": {
+            "n": 119,
+            "failRate": 0.008403361344537815,
+            "unused": 0.11126971173832828
+          },
+          "dynamicLen": {
+            "n": 119,
+            "failRate": 0.008403361344537815,
+            "unused": 0.11126971173832828
+          },
+          "dynamicP95": {
+            "n": 119,
+            "failRate": 0.008403361344537815,
+            "unused": 0.0141297985538058
+          }
+        },
+        {
+          "key": "0xbbbbbbbd7060b1ced79c381ead40d73fcb9ae0c6:0x013b6436",
+          "count": 402,
+          "sampled": 120,
+          "valid": 85,
+          "distinctLens": 5,
+          "est0Median": 74957,
+          "est0Max": 86014,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 85,
+            "failRate": 1,
+            "unused": 0
+          },
+          "fixed": {
+            "n": 85,
+            "failRate": 0,
+            "unused": 0.06978486819566505
+          },
+          "dynamic": {
+            "n": 85,
+            "failRate": 0,
+            "unused": 0.0057882683825510916
+          },
+          "dynamicLen": {
+            "n": 85,
+            "failRate": 0,
+            "unused": 0.0057882683825510916
+          },
+          "dynamicP95": {
+            "n": 85,
+            "failRate": 0,
+            "unused": 0.0057882683825510916
+          }
+        },
+        {
+          "key": "0xe52b14240514e7a05ddda336cff0d99ce8bb7230:0xfb719b60",
+          "count": 383,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 2,
+          "est0Median": 1321832,
+          "est0Max": 1428365,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.30594472077630047
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.07405276754014863
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.008913861572900807
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.008913861572900807
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.008913861572900807
+          }
+        },
+        {
+          "key": "0x1e086a5a8740f2ddebd6b6d292ca998fab9ce3fc:0x39435dac",
+          "count": 378,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 6,
+          "est0Median": 385439,
+          "est0Max": 29000000,
+          "reqMax": 106.41257912418006,
+          "reqP95": 0.006903296978243878,
+          "suggestedBuffer": 0.5,
+          "actual": {
+            "n": 120,
+            "failRate": 0.008333333333333333,
+            "unused": 0.40008910975609757
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0.008333333333333333,
+            "unused": 0.07132957539733129
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0.05,
+            "unused": 0.0410249849572437
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0.06666666666666667,
+            "unused": 0.023192522102666598
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0.075,
+            "unused": 0.012605227761766074
+          }
+        }
+      ]
+    },
+    {
+      "lookback": 10,
+      "overall": {
+        "actual": {
+          "n": 27833,
+          "failRate": 0.23271566126540785,
+          "unused": 0.3512612122385501
+        },
+        "fixed": {
+          "n": 27833,
+          "failRate": 0.20522892087169597,
+          "unused": 0.18942259822250615
+        },
+        "dynamic": {
+          "n": 27833,
+          "failRate": 0.20382962619891712,
+          "unused": 0.32186979833250323
+        },
+        "dynamicLen": {
+          "n": 27833,
+          "failRate": 0.2043955012393367,
+          "unused": 0.2706736687515302
+        },
+        "dynamicP95": {
+          "n": 27833,
+          "failRate": 0.20604258482037105,
+          "unused": 0.3070058013450224
+        }
+      },
+      "groups": [
+        {
+          "key": "0xd32edf6642d917dbbe7b8bf8e5d6f5df6a9fff58:0x0c7abd22",
+          "count": 8283,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 9,
+          "est0Median": 300351,
+          "est0Max": 1950839,
+          "reqMax": 8.001448840696735,
+          "reqP95": 2.1932960555533128,
+          "suggestedBuffer": 0.5,
+          "actual": {
+            "n": 120,
+            "failRate": 0.008333333333333333,
+            "unused": 0.3448838358403212
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0.675,
+            "unused": 0.2582439383561683
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0.6666666666666666,
+            "unused": 0.453673925365717
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0.6666666666666666,
+            "unused": 0.3626654870100261
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0.6666666666666666,
+            "unused": 0.453673925365717
+          }
+        },
+        {
+          "key": "0x754704bc059f8c67012fed69bc8a327a5aafb603:0xe3ee160e",
+          "count": 5728,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 147283,
+          "est0Max": 147303,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.06977024601288143
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004149858505781613
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004149858505781613
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.004149858505781613
+          }
+        },
+        {
+          "key": "0x80c74517bcc2d67ffe02d3ed886796272f647210:0x59558d29",
+          "count": 3004,
+          "sampled": 120,
+          "valid": 119,
+          "distinctLens": 1,
+          "est0Median": 73770,
+          "est0Max": 73991,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 119,
+            "failRate": 1,
+            "unused": 0
+          },
+          "fixed": {
+            "n": 119,
+            "failRate": 0,
+            "unused": 0.06977401977153463
+          },
+          "dynamic": {
+            "n": 119,
+            "failRate": 0,
+            "unused": 0.004186350869319282
+          },
+          "dynamicLen": {
+            "n": 119,
+            "failRate": 0,
+            "unused": 0.004186350869319282
+          },
+          "dynamicP95": {
+            "n": 119,
+            "failRate": 0,
+            "unused": 0.004186350869319282
+          }
+        },
+        {
+          "key": "0x33176be288e54c440941d407df33456a23ede078:0xf31604c7",
+          "count": 2999,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 33641,
+          "est0Max": 33653,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 120,
+            "failRate": 1,
+            "unused": 0
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.08207020579706471
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.017302524940693162
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.017302524940693162
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.017302524940693162
+          }
+        },
+        {
+          "key": "0x1c66b5678cfa7d1b3de49083333b4664c33599af:0xae7e8d81",
+          "count": 1579,
+          "sampled": 120,
+          "valid": 2,
+          "distinctLens": 1,
+          "est0Median": 34362,
+          "est0Max": 34363,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0.05,
+          "actual": {
+            "n": 2,
+            "failRate": 0,
+            "unused": 0.656375
+          },
+          "fixed": {
+            "n": 2,
+            "failRate": 0,
+            "unused": 0.06978790216699828
+          },
+          "dynamic": {
+            "n": 2,
+            "failRate": 0,
+            "unused": 0.04764214348073112
+          },
+          "dynamicLen": {
+            "n": 2,
+            "failRate": 0,
+            "unused": 0.04764214348073112
+          },
+          "dynamicP95": {
+            "n": 2,
+            "failRate": 0,
+            "unused": 0.04764214348073112
+          }
+        },
+        {
+          "key": "0x34b6552d57a35a1d042ccae1951bd1c370112a6f:0x5bf9264c",
+          "count": 1049,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 9,
+          "est0Median": 90569,
+          "est0Max": 362720,
+          "reqMax": 0.0336646401990397,
+          "reqP95": 0.033396417823926106,
+          "suggestedBuffer": 0.0336646401990397,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.09165390628650594
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.051234896044773194
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0.016666666666666666,
+            "unused": 0.015234447723027148
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0.016666666666666666,
+            "unused": 0.00943877764135063
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0.03333333333333333,
+            "unused": 0.015500583690150461
+          }
+        },
+        {
+          "key": "0xf92c9317ec8b7ed80910cfb5beca00b23ee7d2bb:0xedfd04fc",
+          "count": 974,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 661377,
+          "est0Max": 693837,
+          "reqMax": 0.6982966781961757,
+          "reqP95": 0.011807398170103678,
+          "suggestedBuffer": 0.5,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.4919987729143285
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0.025,
+            "unused": 0.18497772555569958
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0.03333333333333333,
+            "unused": 0.328634753279041
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0.03333333333333333,
+            "unused": 0.328634753279041
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0.041666666666666664,
+            "unused": 0.13972104288664025
+          }
+        },
+        {
+          "key": "0xf92c9317ec8b7ed80910cfb5beca00b23ee7d2bb:0x35e534ea",
+          "count": 843,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 2,
+          "est0Median": 675342,
+          "est0Max": 1057147,
+          "reqMax": 0.533946841595381,
+          "reqP95": 0.5153507408098414,
+          "suggestedBuffer": 0.5,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.5303683462695623
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0.075,
+            "unused": 0.3021969754966272
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0.09166666666666666,
+            "unused": 0.4776469667205594
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0.09166666666666666,
+            "unused": 0.4776469667205594
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0.09166666666666666,
+            "unused": 0.47419965251448354
+          }
+        },
+        {
+          "key": "0xae5b4a1775f05b8818209e35c01630feac99b60b:0xae7e8d81",
+          "count": 655,
+          "sampled": 120,
+          "valid": 3,
+          "distinctLens": 1,
+          "est0Median": 33697,
+          "est0Max": 33758,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0.05,
+          "actual": {
+            "n": 3,
+            "failRate": 0,
+            "unused": 0.4155535714285714
+          },
+          "fixed": {
+            "n": 3,
+            "failRate": 0,
+            "unused": 0.09651625013802495
+          },
+          "dynamic": {
+            "n": 3,
+            "failRate": 0,
+            "unused": 0.07499905791913178
+          },
+          "dynamicLen": {
+            "n": 3,
+            "failRate": 0,
+            "unused": 0.07499905791913178
+          },
+          "dynamicP95": {
+            "n": 3,
+            "failRate": 0,
+            "unused": 0.07499905791913178
+          }
+        },
+        {
+          "key": "0x02fe828a897b18ea37fa477436a8013578a3aa96:0xae7e8d81",
+          "count": 650,
+          "sampled": 120,
+          "valid": 4,
+          "distinctLens": 1,
+          "est0Median": 33708,
+          "est0Max": 33768,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0.05,
+          "actual": {
+            "n": 4,
+            "failRate": 0,
+            "unused": 0.41030357142857143
+          },
+          "fixed": {
+            "n": 4,
+            "failRate": 0,
+            "unused": 0.08980534022394487
+          },
+          "dynamic": {
+            "n": 4,
+            "failRate": 0,
+            "unused": 0.06813403880070547
+          },
+          "dynamicLen": {
+            "n": 4,
+            "failRate": 0,
+            "unused": 0.06813403880070547
+          },
+          "dynamicP95": {
+            "n": 4,
+            "failRate": 0,
+            "unused": 0.06813403880070547
+          }
+        },
+        {
+          "key": "0x368ee51e47a594fe1e9908b48228748a30bc7ca4:0xb7a16251",
+          "count": 454,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 1,
+          "est0Median": 252111,
+          "est0Max": 252458,
+          "reqMax": 0.06832137465438559,
+          "reqP95": 0.06826694915254228,
+          "suggestedBuffer": 0.06832137465438559,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.16666658862603304
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.06378320815278492
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0.016666666666666666,
+            "unused": 0.05761019991656549
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0.016666666666666666,
+            "unused": 0.05761019991656549
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0.041666666666666664,
+            "unused": 0.058995353054737305
+          }
+        },
+        {
+          "key": "0x98dc6e90d4c2f212ed9d124ad2afba4833268633:0xb7a16251",
+          "count": 452,
+          "sampled": 120,
+          "valid": 119,
+          "distinctLens": 1,
+          "est0Median": 241399,
+          "est0Max": 241516,
+          "reqMax": 0.13231069638196802,
+          "reqP95": 0.13220892274211105,
+          "suggestedBuffer": 0.13231069638196802,
+          "actual": {
+            "n": 119,
+            "failRate": 0,
+            "unused": 0.1666667005447863
+          },
+          "fixed": {
+            "n": 119,
+            "failRate": 0.06722689075630252,
+            "unused": 0.07074413040966597
+          },
+          "dynamic": {
+            "n": 119,
+            "failRate": 0.008403361344537815,
+            "unused": 0.10657948428315608
+          },
+          "dynamicLen": {
+            "n": 119,
+            "failRate": 0.008403361344537815,
+            "unused": 0.10657948428315608
+          },
+          "dynamicP95": {
+            "n": 119,
+            "failRate": 0.04201680672268908,
+            "unused": 0.109837501065704
+          }
+        },
+        {
+          "key": "0xbbbbbbbd7060b1ced79c381ead40d73fcb9ae0c6:0x013b6436",
+          "count": 402,
+          "sampled": 120,
+          "valid": 1,
+          "distinctLens": 1,
+          "est0Median": 74247,
+          "est0Max": 74247,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0.05,
+          "actual": {
+            "n": 1,
+            "failRate": 1,
+            "unused": 0
+          },
+          "fixed": {
+            "n": 1,
+            "failRate": 0,
+            "unused": 0.06977297784905283
+          },
+          "dynamic": {
+            "n": 1,
+            "failRate": 0,
+            "unused": 0.04762698819907645
+          },
+          "dynamicLen": {
+            "n": 1,
+            "failRate": 0,
+            "unused": 0.04762698819907645
+          },
+          "dynamicP95": {
+            "n": 1,
+            "failRate": 0,
+            "unused": 0.04762698819907645
+          }
+        },
+        {
+          "key": "0xe52b14240514e7a05ddda336cff0d99ce8bb7230:0xfb719b60",
+          "count": 383,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 2,
+          "est0Median": 1321832,
+          "est0Max": 1428365,
+          "reqMax": 0,
+          "reqP95": 0,
+          "suggestedBuffer": 0,
+          "actual": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.30594472077630047
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.07408440440382542
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.00894757722348999
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.00894757722348999
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0,
+            "unused": 0.00894757722348999
+          }
+        },
+        {
+          "key": "0x1e086a5a8740f2ddebd6b6d292ca998fab9ce3fc:0x39435dac",
+          "count": 378,
+          "sampled": 120,
+          "valid": 120,
+          "distinctLens": 6,
+          "est0Median": 385439,
+          "est0Max": 29000000,
+          "reqMax": 105.92821061170311,
+          "reqP95": 0.0068803948550568705,
+          "suggestedBuffer": 0.5,
+          "actual": {
+            "n": 120,
+            "failRate": 0.008333333333333333,
+            "unused": 0.40008910975609757
+          },
+          "fixed": {
+            "n": 120,
+            "failRate": 0.008333333333333333,
+            "unused": 0.07552349116741967
+          },
+          "dynamic": {
+            "n": 120,
+            "failRate": 0.03333333333333333,
+            "unused": 0.05860570674954789
+          },
+          "dynamicLen": {
+            "n": 120,
+            "failRate": 0.075,
+            "unused": 0.034297299239926395
+          },
+          "dynamicP95": {
+            "n": 120,
+            "failRate": 0.058333333333333334,
+            "unused": 0.018007644223867504
+          }
+        }
+      ]
+    }
+  ]
+}
